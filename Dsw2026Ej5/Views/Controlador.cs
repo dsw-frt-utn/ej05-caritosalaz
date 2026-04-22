@@ -19,7 +19,8 @@ public class Controlador
     {
         double consumoElectricos = 0;
         double consumoCombustible = 0;
-        foreach (KeyValuePair<string, double> entry in vehiculos)
+        
+       foreach (KeyValuePair<string, double> entry in vehiculos)
         {
             double consumo = 0;
             Vehiculo? vehiculo = Persistencia.GetVehiculo(entry.Key);
